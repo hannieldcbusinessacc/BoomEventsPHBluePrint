@@ -1,0 +1,214 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans)}
+.root{background:#0a0f1a;min-height:100vh;padding:16px;color:#e8eaf0}
+.header-block{background:linear-gradient(135deg,#1a2540 0%,#0e1a30 100%);border:0.5px solid #2a4a7a;border-radius:12px;padding:16px 20px;margin-bottom:12px;text-align:center}
+.brand-tag{font-size:9px;letter-spacing:2px;color:#4a90d9;text-transform:uppercase;margin-bottom:4px}
+.main-title{font-size:18px;font-weight:500;color:#e8f4ff;line-height:1.3;margin-bottom:4px}
+.sub-title{font-size:11px;color:#7a9cc0;margin-bottom:8px}
+.tagline{font-size:10px;color:#4a90d9;font-style:italic}
+.section-row{display:grid;gap:10px;margin-bottom:10px}
+.two-col{grid-template-columns:1fr 1fr}
+.three-col{grid-template-columns:1fr 1fr 1fr}
+.card{background:#0f1825;border:0.5px solid #1e3050;border-radius:10px;padding:12px}
+.card-accent-blue{border-left:3px solid #2a6ab5}
+.card-accent-teal{border-left:3px solid #1a8a70}
+.card-accent-amber{border-left:3px solid #c07a10}
+.card-accent-purple{border-left:3px solid #6a40c0}
+.card-accent-coral{border-left:3px solid #b04030}
+.card-accent-green{border-left:3px solid #2a7a40}
+.section-num{font-size:8px;letter-spacing:1.5px;color:#3a6090;text-transform:uppercase;margin-bottom:4px}
+.section-label{font-size:11px;font-weight:500;color:#7aaae0;margin-bottom:8px}
+.card-title{font-size:12px;font-weight:500;color:#c0d8f0;margin-bottom:6px}
+.card-body{font-size:10px;color:#7a8ea8;line-height:1.6}
+.dot-list{list-style:none;padding:0}
+.dot-list li{font-size:10px;color:#7a8ea8;line-height:1.7;padding-left:10px;position:relative}
+.dot-list li::before{content:"▸";position:absolute;left:0;color:#2a6ab5;font-size:8px;top:2px}
+.teal-dot li::before{color:#1a8a70}
+.amber-dot li::before{color:#c07a10}
+.purple-dot li::before{color:#6a40c0}
+.coral-dot li::before{color:#b04030}
+.green-dot li::before{color:#2a7a40}
+.highlight-stat{font-size:20px;font-weight:500;color:#4a90d9;margin-bottom:2px}
+.stat-label{font-size:9px;color:#5a7090;text-transform:uppercase;letter-spacing:1px}
+.toc-row{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
+.toc-item{background:#0c1520;border:0.5px solid #1a2e48;border-radius:8px;padding:8px 10px;display:flex;align-items:center;gap:8px}
+.toc-num{font-size:14px;font-weight:500;color:#2a6ab5;min-width:20px}
+.toc-text{font-size:10px;color:#7a9cc0;line-height:1.4}
+.divider{height:0.5px;background:#1a2e48;margin:4px 0 10px}
+.full-width{grid-template-columns:1fr}
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.service-item{background:#0c1520;border:0.5px solid #1a3050;border-radius:6px;padding:7px 9px;font-size:10px;color:#8aaac8;line-height:1.4}
+.service-num{font-size:9px;color:#2a6ab5;font-weight:500;margin-bottom:1px}
+.connector-line{height:1px;background:repeating-linear-gradient(to right,#1e3050 0px,#1e3050 6px,transparent 6px,transparent 10px);margin:8px 0}
+.quote-block{background:#0c1520;border-left:3px solid #4a90d9;border-radius:0 8px 8px 0;padding:10px 14px;font-size:11px;color:#a0b8d0;font-style:italic;text-align:center}
+.badge{display:inline-block;font-size:9px;padding:2px 8px;border-radius:20px;font-weight:500;margin-bottom:6px}
+.badge-blue{background:#0a2040;color:#4a90d9;border:0.5px solid #1a4070}
+.badge-gold{background:#201000;color:#c09020;border:0.5px solid #403010}
+.footer-bar{background:#080e18;border:0.5px solid #1a2e48;border-radius:8px;padding:10px 16px;text-align:center;margin-top:10px}
+.footer-bar p{font-size:9px;color:#3a5070;letter-spacing:1px}
+</style>
+
+<div class="root">
+
+<div class="header-block">
+  <div class="brand-tag">Office of Booms Event PH</div>
+  <div class="main-title">BOOM EVENTS PH</div>
+  <div class="sub-title">Bazaarista Owners Organization and Management Philippines</div>
+  <div class="tagline">"Empowering Entrepreneurs to BOOM"</div>
+</div>
+
+<div style="background:#0c1520;border:0.5px solid #1a3a5a;border-radius:10px;padding:12px;margin-bottom:10px">
+  <div class="section-num">Business Proposal · Series of 2026</div>
+  <div class="card-title" style="font-size:13px;color:#d0e4f8;margin-bottom:4px">Establishment of Boom Events PH as a Professional Bazaar and Marketplace Event Management Organization</div>
+  <div class="tagline" style="font-size:10px">"Empowering Entrepreneurs Through Curated Bazaar and Marketplace Experiences"</div>
+</div>
+
+<div style="margin-bottom:6px">
+  <div class="section-label" style="margin-bottom:6px">Table of contents</div>
+  <div class="toc-row">
+    <div class="toc-item"><span class="toc-num">I</span><span class="toc-text">Executive Overview<br><span style="color:#3a5a80">Summary · Company Overview</span></span></div>
+    <div class="toc-item"><span class="toc-num">II</span><span class="toc-text">Business Foundation<br><span style="color:#3a5a80">Vision · Mission · Market</span></span></div>
+    <div class="toc-item"><span class="toc-num">III</span><span class="toc-text">Core Services<br><span style="color:#3a5a80">Services Offered</span></span></div>
+    <div class="toc-item"><span class="toc-num">IV</span><span class="toc-text">Market Positioning<br><span style="color:#3a5a80">Competitive Advantage</span></span></div>
+    <div class="toc-item"><span class="toc-num">V</span><span class="toc-text">Business Model<br><span style="color:#3a5a80">Revenue · Financial Objective</span></span></div>
+    <div class="toc-item"><span class="toc-num">VI–VII</span><span class="toc-text">Marketing & Closing<br><span style="color:#3a5a80">Strategy · Conclusion</span></span></div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section-label">I · Executive Overview</div>
+<div class="section-row full-width" style="margin-bottom:10px">
+  <div class="card card-accent-blue">
+    <div class="section-num">Section I — A</div>
+    <div class="card-title">Executive Summary</div>
+    <div class="card-body">BOOM EVENTS PH is a professional event organizing and management company specializing in the conceptualization, planning, and execution of bazaars, trade fairs, pop-up markets, and entrepreneurial events across the Philippines.<br><br>By combining strategic event management, visually engaging setups, and targeted marketing, BOOM EVENTS PH delivers memorable and profitable events that elevate both the exhibitor and customer experience.</div>
+  </div>
+</div>
+
+<div class="section-row full-width" style="margin-bottom:10px">
+  <div class="card card-accent-teal">
+    <div class="section-num">Section I — B</div>
+    <div class="card-title">Company Overview · What BOOM PH Serves</div>
+    <div class="services-grid">
+      <div class="service-item"><div class="service-num">01</div>Shopping mall bazaars</div>
+      <div class="service-item"><div class="service-num">02</div>Weekend markets</div>
+      <div class="service-item"><div class="service-num">03</div>Corporate fairs</div>
+      <div class="service-item"><div class="service-num">04</div>Seasonal events</div>
+      <div class="service-item"><div class="service-num">05</div>Trade expos</div>
+      <div class="service-item"><div class="service-num">06</div>Community pop-up markets</div>
+      <div class="service-item"><div class="service-num">07</div>Food & lifestyle festivals</div>
+      <div class="service-item" style="color:#4a90d9;font-size:9px;display:flex;align-items:center">End-to-end event management from vendor recruitment to on-site ops</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+<div class="section-label">II · Business Foundation</div>
+<div class="section-row two-col" style="margin-bottom:10px">
+  <div class="card card-accent-purple">
+    <div class="section-num">Section II — A</div>
+    <div class="card-title">Business Vision</div>
+    <div class="card-body">To become the <span style="color:#a080e0">leading bazaar and marketplace event organizer</span> in the Philippines — recognized for profitable, aesthetically curated, and professionally organized events that help businesses grow and thrive.</div>
+  </div>
+  <div class="card card-accent-purple">
+    <div class="section-num">Section II — A</div>
+    <div class="card-title">Business Mission</div>
+    <div class="card-body">To empower entrepreneurs by creating <span style="color:#a080e0">accessible and professionally managed</span> selling platforms that generate exposure, sales, and long-term business opportunities.</div>
+  </div>
+</div>
+
+<div class="divider"></div>
+<div class="section-label">III · Core Services</div>
+<div class="section-row full-width" style="margin-bottom:10px">
+  <div class="card card-accent-amber">
+    <div class="section-num">Section III — A</div>
+    <div class="card-title">Services Offered</div>
+    <div class="services-grid">
+      <div class="service-item"><div class="service-num" style="color:#c07a10">01</div>Bazaar & Trade Fair Organization</div>
+      <div class="service-item"><div class="service-num" style="color:#c07a10">02</div>Vendor Recruitment & Accreditation</div>
+      <div class="service-item"><div class="service-num" style="color:#c07a10">03</div>Mall & Venue Partnerships</div>
+      <div class="service-item"><div class="service-num" style="color:#c07a10">04</div>Event Marketing & Promotions</div>
+      <div class="service-item"><div class="service-num" style="color:#c07a10">05</div>Booth Layout & Space Planning</div>
+      <div class="service-item"><div class="service-num" style="color:#c07a10">06</div>On-Site Event Management</div>
+      <div class="service-item"><div class="service-num" style="color:#c07a10">07</div>Sponsorship Acquisition</div>
+      <div class="service-item"><div class="service-num" style="color:#c07a10">08</div>Merchant Relations & Support</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+<div class="section-label">IV · Market Positioning</div>
+<div class="section-row full-width" style="margin-bottom:10px">
+  <div class="card card-accent-coral">
+    <div class="section-num">Section IV — A</div>
+    <div class="card-title">Competitive Advantage</div>
+    <ul class="dot-list coral-dot" style="margin-top:4px">
+      <li>Professional event management expertise</li>
+      <li>Strong network of merchants and suppliers</li>
+      <li>Comprehensive marketing support</li>
+      <li>Efficient operational systems</li>
+      <li>Scalable nationwide expansion model</li>
+    </ul>
+  </div>
+</div>
+
+<div class="divider"></div>
+<div class="section-label">V · Business Model</div>
+<div class="section-row two-col" style="margin-bottom:10px">
+  <div class="card card-accent-green">
+    <div class="section-num">Section V — A</div>
+    <div class="card-title">Revenue Streams</div>
+    <ul class="dot-list green-dot" style="margin-top:4px">
+      <li>Merchant booth rental fees</li>
+      <li>Sponsorship packages</li>
+      <li>Advertising & promotional partnerships</li>
+      <li>Event management fees</li>
+      <li>Strategic venue & brand partnerships</li>
+    </ul>
+  </div>
+  <div class="card card-accent-green">
+    <div class="section-num">Section V — B</div>
+    <div class="card-title">Financial Objective</div>
+    <div class="card-body">To establish <span style="color:#4ab080">profitable and sustainable</span> marketplace events that consistently attract high-quality merchants and large consumer audiences.</div>
+  </div>
+</div>
+
+<div class="divider"></div>
+<div class="section-label">VI · Marketing Strategy</div>
+<div class="section-row full-width" style="margin-bottom:10px">
+  <div class="card card-accent-blue">
+    <div class="section-num">Section VI — A</div>
+    <div class="card-title">Marketing Strategy & Financial Objective</div>
+    <div class="services-grid">
+      <div class="service-item"><div class="service-num">01</div>Social media marketing</div>
+      <div class="service-item"><div class="service-num">02</div>Influencer collaborations</div>
+      <div class="service-item"><div class="service-num">03</div>Merchant referral programs</div>
+      <div class="service-item"><div class="service-num">04</div>Mall & developer partnerships</div>
+      <div class="service-item"><div class="service-num">05</div>Email marketing</div>
+      <div class="service-item"><div class="service-num">06</div>Community building</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+<div class="section-label">VII · Closing Section</div>
+<div class="section-row full-width" style="margin-bottom:10px">
+  <div class="card card-accent-teal">
+    <div class="section-num">Section VII — A</div>
+    <div class="card-title">Conclusion</div>
+    <div class="card-body">BOOM PH is positioned to become a premier organizer of bazaars and entrepreneurial events in the Philippines. By combining strong management, innovative marketing, and a deep commitment to supporting entrepreneurs, BOOM PH will create vibrant marketplaces where businesses can truly thrive.</div>
+  </div>
+</div>
+
+<div class="quote-block">
+  "Empowering Entrepreneurs Through Curated Bazaar and Marketplace Experiences"
+</div>
+
+<div class="footer-bar" style="margin-top:10px">
+  <p>OFFICE OF BOOMS EVENT PH &nbsp;·&nbsp; BAZAARISTA OWNERS ORGANIZATION AND MANAGEMENT PHILIPPINES &nbsp;·&nbsp; 2026</p>
+</div>
+
+</div>
